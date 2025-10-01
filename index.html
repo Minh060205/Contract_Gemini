@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Điền Hợp Đồng từ CCCD • Gemini</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/static/styles.css" rel="stylesheet">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">CCCD → Hợp đồng</div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2>Tải tệp</h2>
+    <form id="formUpload">
+      <div class="grid">
+        <div class="field">
+          <label>Ảnh CCCD (JPG/PNG)</label>
+          <input type="file" id="cccd" name="cccd" accept="image/*" required>
+        </div>
+        <div class="field">
+          <label>Ảnh Hợp đồng (JPG/PNG)</label>
+          <input type="file" id="contract" name="contract" accept="image/*" required>
+        </div>
+        <div class="field">
+          <label>Font Times New Roman (.ttf) — tùy chọn</label>
+          <input type="file" id="font" name="font" accept=".ttf">
+        </div>
+      </div>
+
+      <!-- Xem trước tệp đã upload -->
+      <div class="upload-previews">
+        <div>
+          <div class="label-muted">Xem trước CCCD</div>
+          <div class="preview"><img id="cccdPreview" alt="CCCD"></div>
+        </div>
+        <div>
+          <div class="label-muted">Xem trước Hợp đồng</div>
+          <div class="preview"><img id="contractPreview" alt="Hợp đồng"></div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn primary" id="runBtn">Trích xuất</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Kết quả</h2>
+    <div id="resultArea" class="result">
+      <div class="preview">
+        <img id="resultImg" alt="Kết quả sẽ hiển thị ở đây">
+      </div>
+      <div class="meta">
+        <h3>Thông tin trích xuất</h3>
+        <pre id="jsonBox">{}</pre>
+        <a id="downloadBtn" class="btn disabled" href="#" download aria-disabled="true">Download JPG</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">© 2025</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
